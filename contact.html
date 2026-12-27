@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Aymen Kharrat (Personal Portfolio)</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header id="site-header"></header>
+
+    <main>
+      <h1>Get in Touch</h1>
+      <p class="intro">
+        Have a question, an idea, or an opportunity? Feel free to contact me.
+        I'm always open to connecting with new people and exchanging ideas.
+      </p>
+
+      <div class="contact-layout">
+        <section class="contact-info">
+          <h2>Let's Connect</h2>
+          <p>
+            Feel free to contact me for questions, collaborations, or
+            professional opportunities.
+          </p>
+          <ul>
+            <!-- Replace with your own email address -->
+            <li>
+              <span class="contact-icon" aria-hidden="true">📩</span>
+              <a href="mailto:aymenkharrat74@gmail.com"
+                >aymenkharrat74@gmail.com</a
+              >
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">📍</span> Tunisia
+            </li>
+          </ul>
+          <h3>I'm Open to:</h3>
+          <ul class="open-to">
+            <li>Academic and professional discussions.</li>
+            <li>Collaboration on interesting projects.</li>
+            <li>Learning and networking opportunities.</li>
+          </ul>
+        </section>
+
+        <section class="form-box">
+          <h2>Send Me a Message</h2>
+          <form id="contact-form" novalidate>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+            <span class="field-error" id="name-error"></span>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required />
+            <span class="field-error" id="email-error"></span>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required />
+            <span class="field-error" id="subject-error"></span>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <span class="field-error" id="message-error"></span>
+
+            <p id="form-status" class="status" role="status"></p>
+            <button type="submit" id="send-button" class="button">
+              Send Message
+            </button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="js/layout.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>

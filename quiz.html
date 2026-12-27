@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space and Astronomy Quiz | Aymen Kharrat – Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="title-with-image">
+      <img src="images/space.jpeg" alt="Space" width="64" height="64">
+      <h1>Space and Astronomy Quiz</h1>
+    </div>
+    <p class="intro">Answer the 12 questions, then click Submit to see your score and the correct answers. Questions marked "Select all that apply" have more than one correct option, and you must choose all of them to get the point.</p>
+    <form id="quiz-form">
+      <fieldset>
+        <legend>1. Which planet is the closest to the Sun?</legend>
+        <label><input type="radio" name="q1" value="a"> Venus</label>
+        <label><input type="radio" name="q1" value="b"> Mercury</label>
+        <label><input type="radio" name="q1" value="c"> Mars</label>
+        <label><input type="radio" name="q1" value="d"> Earth</label>
+      </fieldset>
+      <fieldset>
+        <legend>2. Which planet is the largest in our Solar System?</legend>
+        <label><input type="radio" name="q2" value="a"> Saturn</label>
+        <label><input type="radio" name="q2" value="b"> Neptune</label>
+        <label><input type="radio" name="q2" value="c"> Jupiter</label>
+        <label><input type="radio" name="q2" value="d"> Uranus</label>
+      </fieldset>
+      <fieldset>
+        <legend>3. Which planet is known as the Red Planet?</legend>
+        <label><input type="radio" name="q3" value="a"> Mars</label>
+        <label><input type="radio" name="q3" value="b"> Jupiter</label>
+        <label><input type="radio" name="q3" value="c"> Mercury</label>
+        <label><input type="radio" name="q3" value="d"> Venus</label>
+      </fieldset>
+      <fieldset>
+        <legend>4. Which of these are planets of our Solar System? (Select all that apply)</legend>
+        <label><input type="checkbox" name="q4" value="a"> Mars</label>
+        <label><input type="checkbox" name="q4" value="b"> Pluto</label>
+        <label><input type="checkbox" name="q4" value="c"> Venus</label>
+        <label><input type="checkbox" name="q4" value="d"> Neptune</label>
+      </fieldset>
+      <fieldset>
+        <legend>5. In which galaxy is our Solar System?</legend>
+        <label><input type="radio" name="q5" value="a"> Andromeda</label>
+        <label><input type="radio" name="q5" value="b"> The Milky Way</label>
+        <label><input type="radio" name="q5" value="c"> Triangulum</label>
+        <label><input type="radio" name="q5" value="d"> Whirlpool</label>
+      </fieldset>
+      <fieldset>
+        <legend>6. About how long does sunlight take to reach Earth?</legend>
+        <label><input type="radio" name="q6" value="a"> 8 seconds</label>
+        <label><input type="radio" name="q6" value="b"> 8 minutes</label>
+        <label><input type="radio" name="q6" value="c"> 8 hours</label>
+        <label><input type="radio" name="q6" value="d"> 8 days</label>
+      </fieldset>
+      <fieldset>
+        <legend>7. What is the Sun?</legend>
+        <label><input type="radio" name="q7" value="a"> A planet</label>
+        <label><input type="radio" name="q7" value="b"> A moon</label>
+        <label><input type="radio" name="q7" value="c"> A comet</label>
+        <label><input type="radio" name="q7" value="d"> A star</label>
+      </fieldset>
+      <fieldset>
+        <legend>8. Who was the first human to walk on the Moon?</legend>
+        <label><input type="radio" name="q8" value="a"> Neil Armstrong</label>
+        <label><input type="radio" name="q8" value="b"> Yuri Gagarin</label>
+        <label><input type="radio" name="q8" value="c"> Buzz Aldrin</label>
+        <label><input type="radio" name="q8" value="d"> John Glenn</label>
+      </fieldset>
+      <fieldset>
+        <legend>9. Which of these planets are gas giants? (Select all that apply)</legend>
+        <label><input type="checkbox" name="q9" value="a"> Jupiter</label>
+        <label><input type="checkbox" name="q9" value="b"> Saturn</label>
+        <label><input type="checkbox" name="q9" value="c"> Mars</label>
+        <label><input type="checkbox" name="q9" value="d"> Venus</label>
+      </fieldset>
+      <fieldset>
+        <legend>10. How many planets are there in our Solar System?</legend>
+        <label><input type="radio" name="q10" value="a"> 7</label>
+        <label><input type="radio" name="q10" value="b"> 8</label>
+        <label><input type="radio" name="q10" value="c"> 9</label>
+        <label><input type="radio" name="q10" value="d"> 10</label>
+      </fieldset>
+      <fieldset>
+        <legend>11. Which force keeps the planets in orbit around the Sun?</legend>
+        <label><input type="radio" name="q11" value="a"> Magnetism</label>
+        <label><input type="radio" name="q11" value="b"> Friction</label>
+        <label><input type="radio" name="q11" value="c"> Gravity</label>
+        <label><input type="radio" name="q11" value="d"> Air pressure</label>
+      </fieldset>
+      <fieldset>
+        <legend>12. What is a light-year?</legend>
+        <label><input type="radio" name="q12" value="a"> A unit of distance</label>
+        <label><input type="radio" name="q12" value="b"> A unit of time</label>
+        <label><input type="radio" name="q12" value="c"> A unit of speed</label>
+        <label><input type="radio" name="q12" value="d"> A unit of mass</label>
+      </fieldset>
+      <button type="submit" class="button">Submit</button>
+    </form>
+    <section id="result" hidden>
+      <h2>Your Result</h2>
+      <div id="result-content"></div>
+      <button type="button" id="retake" class="button">Retake Quiz</button>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/layout.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
